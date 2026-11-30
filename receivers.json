@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:52:26.171Z",
+  "updated": "2026-11-30T21:20:00.182Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -420,6 +420,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmx3dzcpuv2e6"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:00",
+      "carrier": "K&S - #203",
+      "customer": "Gilman Cheese",
+      "ref": "PO 1296",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": "",
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmx3rujedd8wl"
     },
     {
       "date": "2026-12-02",
