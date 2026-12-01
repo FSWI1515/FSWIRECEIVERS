@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:20:00.182Z",
+  "updated": "2026-12-01T16:57:25.371Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -476,6 +476,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmwwdoh8259yb"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "10:00",
+      "carrier": "FedEx Freight - #301",
+      "customer": "",
+      "ref": "",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 1,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmx4xwpkror5q"
     },
     {
       "date": "2026-12-03",
