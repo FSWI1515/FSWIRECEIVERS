@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:58:13.223Z",
+  "updated": "2026-12-02T19:02:46.769Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -532,6 +532,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmwwdt622m1k7"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "14:00",
+      "carrier": "PTI",
+      "customer": "",
+      "ref": "Trader Joes RSC",
+      "door": "",
+      "type": "Full truckload",
+      "status": "scheduled",
+      "qty": 56,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmx6htrshuall"
     },
     {
       "date": "2026-12-04",
