@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:09:36.228Z",
+  "updated": "2026-12-03T14:28:16.847Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -574,6 +574,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmx66z20c46vt"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "13:00",
+      "carrier": "PTI",
+      "customer": "",
+      "ref": "O&H RSC",
+      "door": "",
+      "type": "Full truckload",
+      "status": "scheduled",
+      "qty": 22,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmx7ngm6nr6tk"
     },
     {
       "date": "2026-12-04",
