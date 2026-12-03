@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:18:01.106Z",
+  "updated": "2026-12-03T20:46:22.031Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -588,6 +588,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmx7rddhevfka"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "13:00",
+      "carrier": "PTI",
+      "customer": "",
+      "ref": "O&H #1 Kringle Box",
+      "door": "",
+      "type": "Full truckload",
+      "status": "scheduled",
+      "qty": 52,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmx80yu6n59i4"
     },
     {
       "date": "2026-12-04",
