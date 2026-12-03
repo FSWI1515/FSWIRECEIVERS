@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:17:44.066Z",
+  "updated": "2026-12-03T16:18:01.106Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -518,20 +518,6 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmx6b8fdz7fkq"
-    },
-    {
-      "date": "2026-12-03",
-      "time": "13:00",
-      "carrier": "HTH Logistics",
-      "customer": "",
-      "ref": "PO#010142 O&H Appt#066",
-      "door": "",
-      "type": "Full truckload",
-      "status": "scheduled",
-      "qty": 24,
-      "unit": "pallets",
-      "notes": "",
-      "id": "rmwwdt622m1k7"
     },
     {
       "date": "2026-12-03",
