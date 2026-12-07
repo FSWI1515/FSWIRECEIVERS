@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:02:18.522Z",
+  "updated": "2026-12-07T16:02:41.883Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -714,6 +714,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxdgkxzuakn2"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "09:00",
+      "carrier": "CMM",
+      "customer": "",
+      "ref": "CSW O&H",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 56,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxdglg0r0na4"
     }
   ]
 }
