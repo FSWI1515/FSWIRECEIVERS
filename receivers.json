@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:52:25.881Z",
+  "updated": "2026-12-07T19:20:50.048Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -728,6 +728,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxdgphrn9gsx"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "13:00",
+      "carrier": "Valley",
+      "customer": "",
+      "ref": "O&H",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 8,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxdno8zjay62"
     },
     {
       "date": "2026-12-09",
