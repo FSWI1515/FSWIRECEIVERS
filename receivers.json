@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:05:50.771Z",
+  "updated": "2026-12-07T17:52:25.881Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -686,6 +686,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxdbphx0lc8k"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "09:00",
+      "carrier": "ECHO - #203",
+      "customer": "Plastic",
+      "ref": "",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 14,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxdkik9k5j6z"
     },
     {
       "date": "2026-12-08",
