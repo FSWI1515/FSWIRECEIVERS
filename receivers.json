@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:07:36.485Z",
+  "updated": "2026-12-11T17:39:50.261Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -980,6 +980,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxhrkoykj7ye"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "08:00",
+      "carrier": "CMM",
+      "customer": "",
+      "ref": "CSW O&H Kringle",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 56,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxj9trw5h68y"
     },
     {
       "date": "2026-12-14",
