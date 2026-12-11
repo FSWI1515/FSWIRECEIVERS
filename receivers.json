@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:40:37.300Z",
+  "updated": "2026-12-11T17:41:52.220Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1036,6 +1036,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxi1t485nfke"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "09:00",
+      "carrier": "Valley",
+      "customer": "",
+      "ref": "O&H PO#10422 Appt055",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 11,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxj9wdzwfuri"
     }
   ]
 }
