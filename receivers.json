@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:29:19.049Z",
+  "updated": "2026-12-15T15:16:46.684Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1120,6 +1120,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxkvqat3we7l"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "09:00",
+      "carrier": "GREAT LAKES",
+      "customer": "",
+      "ref": "O&H Appt#077",
+      "door": "",
+      "type": "Full truckload",
+      "status": "scheduled",
+      "qty": 24,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxouh7fgz2xj"
     },
     {
       "date": "2026-12-16",
