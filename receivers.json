@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:16:46.684Z",
+  "updated": "2026-12-15T17:03:19.604Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1120,6 +1120,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxkvqat3we7l"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "08:00",
+      "carrier": "DOHRN",
+      "customer": "",
+      "ref": "3 skids HFC Appt#002",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 3,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxoya88k099o"
     },
     {
       "date": "2026-12-16",
