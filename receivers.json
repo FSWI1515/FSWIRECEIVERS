@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:54:11.271Z",
+  "updated": "2026-12-16T20:56:41.176Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1176,6 +1176,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxoohg3djkp2"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "08:00",
+      "carrier": "DOHRN - #409",
+      "customer": "Books",
+      "ref": "",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 3,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxqm26l4cohu"
     },
     {
       "date": "2026-12-17",
