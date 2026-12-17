@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:23:46.146Z",
+  "updated": "2026-12-17T22:37:44.262Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1260,6 +1260,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxs4m0v6igkh"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "11:00",
+      "carrier": "Magnum - #509",
+      "customer": "PKDS",
+      "ref": "",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 1,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxs53zk6oju3"
     }
   ]
 }
