@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:25:04.165Z",
+  "updated": "2026-12-19T12:54:26.302Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1288,6 +1288,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxt9dqudox11"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "07:00",
+      "carrier": "UBER",
+      "customer": "",
+      "ref": "PO#7778 Appt#099",
+      "door": "",
+      "type": "Full truckload",
+      "status": "scheduled",
+      "qty": 24,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxuf5kamhmjl"
     }
   ]
 }
