@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:37:27.991Z",
+  "updated": "2026-12-22T15:39:01.293Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1344,6 +1344,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxuf5kamhmjl"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:00",
+      "carrier": "Priority One",
+      "customer": "",
+      "ref": "O&H PO#010169 PO#010213",
+      "door": "",
+      "type": "Full truckload",
+      "status": "scheduled",
+      "qty": 47,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxyvcrvxcude"
     }
   ]
 }
