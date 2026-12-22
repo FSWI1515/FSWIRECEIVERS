@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:04:27.247Z",
+  "updated": "2026-12-22T15:37:27.991Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1316,6 +1316,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxxtolbj90qr"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "09:00",
+      "carrier": "DOHRN",
+      "customer": "",
+      "ref": "HFC Appt#044",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 1,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmxyvarw6izai"
     },
     {
       "date": "2026-12-29",
