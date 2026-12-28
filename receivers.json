@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:43:34.841Z",
+  "updated": "2026-12-28T13:44:01.912Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1442,20 +1442,6 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmy7bux0p4lzh"
-    },
-    {
-      "date": "2027-01-12",
-      "time": "08:00",
-      "carrier": "v",
-      "customer": "",
-      "ref": "",
-      "door": "",
-      "type": "LTL / Freight",
-      "status": "scheduled",
-      "qty": "",
-      "unit": "pallets",
-      "notes": "",
-      "id": "rmy7bvfehsx9c"
     }
   ]
 }
