@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:41:52.058Z",
+  "updated": "2026-12-28T13:42:34.952Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1400,6 +1400,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxyvcrvxcude"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "08:00",
+      "carrier": "Vally",
+      "customer": "",
+      "ref": "Cream Cheese",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 10,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmy7bu56wylg2"
     }
   ]
 }
