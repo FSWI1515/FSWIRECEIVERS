@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:40:38.340Z",
+  "updated": "2026-12-29T17:53:17.775Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1428,6 +1428,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmxyvcrvxcude"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "13:00",
+      "carrier": "PTI",
+      "customer": "",
+      "ref": "O&H TRADER JOES RSC Appt#099",
+      "door": "",
+      "type": "Full truckload",
+      "status": "scheduled",
+      "qty": 52,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmy908ez3yueh"
     },
     {
       "date": "2027-01-04",
