@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:39:17.532Z",
+  "updated": "2026-12-30T20:07:25.606Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1456,6 +1456,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmy7bu56wylg2"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "09:00",
+      "carrier": "RIO",
+      "customer": "",
+      "ref": "HFC Appt#301",
+      "door": "",
+      "type": "Full truckload",
+      "status": "scheduled",
+      "qty": 40,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmyakgrdy4w98"
     },
     {
       "date": "2027-01-04",
