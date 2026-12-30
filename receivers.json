@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:53:17.775Z",
+  "updated": "2026-12-30T15:39:17.532Z",
   "receivers": [
     {
       "date": "2026-11-12",
@@ -1456,6 +1456,20 @@
       "unit": "pallets",
       "notes": "",
       "id": "rmy7bu56wylg2"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "10:00",
+      "carrier": "SAIA - #107",
+      "customer": "premier print",
+      "ref": "",
+      "door": "",
+      "type": "LTL / Freight",
+      "status": "scheduled",
+      "qty": 4,
+      "unit": "pallets",
+      "notes": "",
+      "id": "rmyaavxr04u9l"
     },
     {
       "date": "2027-01-07",
